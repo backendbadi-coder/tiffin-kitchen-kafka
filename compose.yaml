@@ -1,0 +1,8 @@
+name: tiffin-kitchen-kafka
+
+services:
+  kafka:
+    # Official Apache Kafka image: single node in KRaft mode (no ZooKeeper) with default config on port 9092
+    image: apache/kafka:4.3.1
+    ports:
+      - "127.0.0.1:9092:9092"
